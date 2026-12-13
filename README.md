@@ -28,7 +28,7 @@ Useful build knobs (all optional):
 ```.sh
 TERMUX_DOCKER__IMAGE_NAME=ghcr.io/involvex/termux-docker \
 TERMUX_DOCKER__BOOTSTRAP_VERSION='2026.02.12-r1%2Bapt.android-7' \
-TERMUX_DOCKER__INVAPP_BUN_VERSION=1.4.2 \
+TERMUX_DOCKER__INVAPP_BUN_VERSION=1.4.5 \
 TERMUX_DOCKER__INVAPP_BUN_BASELINE=0 \
 TERMUX_DOCKER__INVAPP_WITH_AI=0 \
 ./generate.sh --invapp

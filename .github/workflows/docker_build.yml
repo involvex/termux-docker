@@ -77,6 +77,14 @@ jobs:
         fi
         echo "seed tree: $(cd termux-app-src/app/src/main/assets/invapp && pwd) ($(find termux-app-src/app/src/main/assets/invapp -type f | wc -l) files)"
 
+    # armv7 guest binaries cannot run natively on ubuntu-24.04-arm (aarch64).
+    # Register qemu-user for linux/arm/v7 so Dockerfile RUN uses the Termux sh.
+    - name: Set up QEMU for arm32 guests
+      if: matrix.architecture == 'arm'
+      uses: docker/setup-qemu-action@v3
+      with:
+        platforms: arm
+
     - name: Build image
       run: |
         set -eu

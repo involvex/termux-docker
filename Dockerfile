@@ -64,7 +64,7 @@ RUN . $TERMUX__PREFIX/bin/termux-setup-package-manager && \
 # HOME/PREFIX are passed explicitly: this stage only sets PATH, so relying on
 # the shell's passwd lookup would risk seeding into "/".
 ARG TERMUX__HOME
-ARG TERMUX_DOCKER__INVAPP_BUN_VERSION=1.4.2
+ARG TERMUX_DOCKER__INVAPP_BUN_VERSION=1.4.5
 ARG TERMUX_DOCKER__INVAPP_BUN_BASELINE=0
 ARG TERMUX_DOCKER__INVAPP_WITH_AI=0
 RUN if [ -f "$TERMUX__PREFIX/tmp/invapp-seed/seed.sh" ]; then \
